@@ -1,0 +1,13 @@
+              precision    recall  f1-score   support
+
+      BENIGN      0.914     0.968     0.940      9000
+        DDoS      0.998     0.998     0.998      1800
+    PortScan      1.000     1.000     1.000      1500
+  BruteForce      0.978     0.983     0.981       900
+   WebAttack      0.776     0.777     0.777       750
+      Botnet      0.856     0.521     0.648       750
+Infiltration      0.537     0.242     0.334       450
+
+    accuracy                          0.923     15150
+   macro avg      0.866     0.784     0.811     15150
+weighted avg      0.915     0.923     0.915     15150

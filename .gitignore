@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+data/flows.csv
+data/raw/
+results/*monitor.csv
